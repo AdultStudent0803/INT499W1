@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 function NavBar() {
   return (
     <nav className="navbar">
-      <h2>🎬StreamList</h2>
+      <h2>🎥 StreamList</h2>
 
       <div className="links">
         <Link to="/">Home</Link>
